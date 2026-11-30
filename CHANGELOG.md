@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [2026.11] - 2026-12-01
+
+- November 2026 maintenance release (2026-12-01): documentation only, no code changes. Last code commit: 2026-08-10.
+- Security: full-history secret scan (gitleaks) found no live secrets; Dependabot alerts and security-update pull requests are now on.
+- Backup: full mirror of the repository verified on 2026-11-30.
+
 ## [2026.10] - 2026-10-12
 
 - Public image host for the LinkedIn campaign run from the private `linkedin-engine` repo; scheduling CSVs reference these 28 files by raw URL. Contents: `day01/` (8) and `day06/` (10) carousel slides, `day02/` and `day08/` single cards, `day04/` photo, `week2/` (7 post images).

@@ -15,7 +15,7 @@ Asset-only repo: no code, no build. File names are campaign-day based, so these 
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 ## Work with SkynetLabs
 
